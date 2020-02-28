@@ -1,5 +1,9 @@
-# more shematics will come later.
+## more shematics will come later.
 
-![Alt text](/img/connection.png?raw=true "wiring")
+### The button-layout
 
-![Alt text](/img/button.png?raw=true "button mapping")
+![](https://github.com/Maschine2501/Volumio-OledUI/blob/master/img/button.png)
+
+### The GPIO connections
+
+![](https://github.com/Maschine2501/Volumio-OledUI/blob/master/img/connection.png)
