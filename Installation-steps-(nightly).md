@@ -24,9 +24,9 @@
 
 ### bug:
 
--The Values in Data from REST API is not detected correctly
--Textpositions not final
--buttons not implemented yet
+- The Values in Data from REST API is not detected correctly
+- Textpositions not final
+- buttons not implemented yet
 
 ```
 Step 1:
