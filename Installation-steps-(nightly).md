@@ -36,6 +36,8 @@ sudo apt-get install -y python-dev python-pip libfreetype6-dev libjpeg-dev build
 sudo pip install --upgrade setuptools pip wheel
  
 sudo pip install --upgrade socketIO-client-2 luma.oled
+
+sudo apt-get install python-pycurl
  
 ### Step 1 need to be done once, not every time you want to update.
 
