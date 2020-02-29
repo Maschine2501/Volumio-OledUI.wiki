@@ -17,8 +17,14 @@
 
 - changed modal MediaInfoScreen to its own class
 
+### 29.02.2020 (major changes!)
+
+- added pycurl
+- added command for get and receive from REST API (ButtonD)
+
 ### bug:
 
+-The Values in Data from REST API is not detected correctly
 -Textpositions not final
 -buttons not implemented yet
 
