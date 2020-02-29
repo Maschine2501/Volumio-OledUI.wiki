@@ -13,6 +13,10 @@
 - added ButtonD
 - added new modal: MediaInfoScreen 
 
+### 29.02.2020 (major changes!)
+
+- changed modal MediaInfoScreen to its own class
+
 ### bug:
 
 -Textpositions not final
@@ -52,12 +56,6 @@ reboot
 
 ## installation steps (Update)
 ```
-### for stable:
-
-sudo systemctl disable oledui.service
-
-sudo rm -r Volumio-OledUI
-
 ### for nightly:
 
 sudo systemctl disable oledui-nightly.service
