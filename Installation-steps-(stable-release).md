@@ -29,3 +29,12 @@ sudo systemctl enable oledui.service
 
 reboot
 ```
+
+## installation steps (Update)
+
+```
+### for stable:
+
+sudo systemctl disable oledui.service
+
+sudo rm -r Volumio-OledUI
