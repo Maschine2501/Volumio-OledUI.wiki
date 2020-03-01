@@ -27,6 +27,10 @@
 - Rest-Api-Data import and output to display implemented 
 - added all buttons
 
+### 01.03.2020
+
+-added Button functions regarding to button-truthtable
+
 ### bug:
 
 - Textpositions not final
