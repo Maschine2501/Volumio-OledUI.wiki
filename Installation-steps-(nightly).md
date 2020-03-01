@@ -22,11 +22,15 @@
 - added pycurl
 - added command for get and receive from REST API (ButtonD)
 
+### 29.02.2020
+
+- Rest-Api-Data import and output to display implemented 
+- added all buttons
+
 ### bug:
 
-- The Values in Data from REST API is not detected correctly
 - Textpositions not final
-- buttons not implemented yet
+- button function may have some logical issues -> will soon be solved
 
 ```
 Step 1:
