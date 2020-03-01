@@ -8,6 +8,10 @@
 
 ![Wiring](https://github.com/Maschine2501/Volumio-OledUI/blob/master/wiki/connection.png)
 
+### Shematic for Buttons (pull-up):
+
+![Pull-Up-Resistor](https://github.com/Maschine2501/Volumio-OledUI/blob/master/wiki/Screenshot%20-%2001.03.2020%20%2C%2015_54_59.png)
+
 ### The truthtable for the buttons
 
 ![Truthtable](https://github.com/Maschine2501/Volumio-OledUI/blob/master/wiki/Button-truth-table.png)
