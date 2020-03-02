@@ -13,3 +13,8 @@ https://www.keshikan.net/fonts-e.html
 ![Oxanium](https://github.com/Maschine2501/Volumio-OledUI/blob/master/wiki/Oxanium.png)
 
 https://github.com/sevmeyer/oxanium
+
+#### Entypo font:
+
+
+https://github.com/danielbruce/entypo
