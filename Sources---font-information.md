@@ -16,5 +16,6 @@ https://github.com/sevmeyer/oxanium
 
 #### Entypo font:
 
+![Entypo](https://github.com/Maschine2501/Volumio-OledUI/blob/master/wiki/entypo.jpg)
 
 https://github.com/danielbruce/entypo
