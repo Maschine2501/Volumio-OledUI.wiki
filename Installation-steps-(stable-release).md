@@ -13,6 +13,8 @@ sudo pip install --upgrade setuptools pip wheel
  
 sudo pip install --upgrade socketIO-client-2 luma.oled
 
+sudo apt-get install python-pycurl
+
 ### Step 1 needs to be done once, not every time you want to update.
 
 Step 2:
