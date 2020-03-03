@@ -29,7 +29,15 @@
 
 ### 01.03.2020
 
--added Button functions regarding to button-truthtable
+- added Button functions regarding to button-truthtable
+
+### 02.03.2020
+
+- fixed artifact issue in shutdown screen
+- fixed: Medialibrary-info to Standby screen
+- changed icons
+
+- merged Nightly to Stable
 
 ### bug:
 
