@@ -44,12 +44,13 @@
 - Textpositions not final
 - button function may have some logical issues -> will soon be solved
 
+
+#### If not done yet, set local system time zone:
+
+* sudo dpkg-reconfigure tzdata
+
 ```
 Step 1:
-
-If not done yet, set local system time zone:
-
-sudo dpkg-reconfigure tzdata
 
 sudo apt-get update
  
