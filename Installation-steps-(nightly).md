@@ -57,9 +57,13 @@ sudo apt-get update
  
 sudo apt-get install -y python-dev python-pip libfreetype6-dev libjpeg-dev build-essential python-rpi.gpio
  
-sudo pip install --upgrade setuptools pip wheel
- 
-sudo pip install --upgrade socketIO-client-2 luma.oled
+sudo pip install setuptools==42.0.0
+
+sudo pip install --upgrade pip wheel
+
+sudo pip install --upgrade socketIO-client-2 
+
+sudo pip install luma.oled==3.0.1
 
 sudo apt-get install python-pycurl
  
