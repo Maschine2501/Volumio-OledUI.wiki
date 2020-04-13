@@ -47,13 +47,13 @@ sudo pip3 install -U setuptools
 ---
 sudo dpkg-reconfigure tzdata
 
-sudo apt-get install -y python3-dev python3-setuptools python3-pip libfreetype6-dev libjpeg-dev build-essential python3-rpi.gpio
+sudo apt-get install -y python3-dev python3-setuptools python3-pip libfreetype6-dev libjpeg-dev build-essential python-rpi.gpio
 
 sudo pip3 install --upgrade setuptools pip wheel
 
 sudo pip3 install --upgrade socketIO-client luma.oled
 
-sudo apt-get install python3-pycurl
+sudo apt-get install python-pycurl
 
 ## 4th step:
 ---
