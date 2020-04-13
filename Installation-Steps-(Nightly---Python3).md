@@ -4,37 +4,44 @@ sudo apt-get update
 
 ## 2nd step:
 ---
-sudo apt-get install -y build-essential tk-dev libncurses5-dev libncursesw5-dev libreadline6-dev libdb5.3-dev libgdbm-dev libsqlite3-dev libssl-dev libbz2-dev libexpat1-dev liblzma-dev zlib1g-dev libffi-dev tar wget vim
+sudo apt-get install build-essential libc6-dev
 
-wget https://www.python.org/ftp/python/3.8.2/Python-3.8.2.tgz
+sudo apt-get install libncurses5-dev libncursesw5-dev libreadline6-dev
 
-sudo tar xzf Python-3.8.2.tgz
+sudo apt-get install libdb5.3-dev libgdbm-dev libsqlite3-dev libssl-dev
 
-sudo -s
+sudo apt-get install libbz2-dev libexpat1-dev liblzma-dev zlib1g-dev
 
-apt install libssl-dev libncurses5-dev libsqlite3-dev libreadline-dev libtk8.5 libgdm-dev libdb4o-cil-dev libpcap-dev
+wget https://www.python.org/ftp/python/3.5.2/Python-3.5.2.tgz
 
-cd
+tar -zxvf Python-3.5.2.tgz
 
-cd Python-3.8.2
+cd Python-3.5.2
 
-sudo ./configure
+./configure
 
-sudo make
+make -j4
 
 sudo make install
 
+cd
+
+sudo rm -fr ./Python-3.5.2*
+
 ## Check Python Version:
 ---
-python3 -V
+python3 --version
 
+pip3 list
 ## If python3 != 3.8.2, set symlink:
 ---
 alias python3=python3.8
 
-#### remove package:
+## Update your default pip installation with:
 ---
-sudo rm -f Python-3.8.2.tgz
+sudo pip3 install -U pip
+
+sudo pip3 install -U setuptools
 
 ## 3rd step:
 ---
