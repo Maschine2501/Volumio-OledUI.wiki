@@ -40,7 +40,7 @@ sudo rm -f Python-3.8.2.tgz
 ---
 sudo dpkg-reconfigure tzdata
 
-sudo apt-get install -y python3.8-dev python3.8-setuptools python3.8-pip libfreetype6-dev libjpeg-dev build-essential python3.8-rpi.gpio
+sudo apt-get install -y python3-dev python3-setuptools python3-pip libfreetype6-dev libjpeg-dev build-essential python3-rpi.gpio
 
 sudo pip3.8 install --upgrade setuptools pip wheel
 
