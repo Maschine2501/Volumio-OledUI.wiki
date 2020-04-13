@@ -59,13 +59,13 @@ sudo apt-get install python3-pycurl
 ---
 git clone https://github.com/Maschine2501/Volumio-OledUI.git
  
-chmod +x ~/Volumio-OledUI/oledui-nightly.py
+chmod +x ~/Volumio-OledUI/oledui-nightlyPY3.py
  
-sudo cp ~/Volumio-OledUI/oledui-nightly.service /lib/systemd/system/
+sudo cp ~/Volumio-OledUI/oledui-nightlyPY3.service /lib/systemd/system/
  
 sudo systemctl daemon-reload
  
-sudo systemctl enable oledui-nightly.service
+sudo systemctl enable oledui-nightlyPY3.service
 
 reboot
 
