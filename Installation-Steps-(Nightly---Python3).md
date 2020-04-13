@@ -18,11 +18,13 @@ sudo make -j4
 
 sudo make install
 
-alias python3=python3.8
-
 ## Check Python Version:
 ---
 python3 -V
+
+## If python3 != 3.8.2, set symlink:
+---
+alias python3=python3.8
 
 #### remove package:
 ---
