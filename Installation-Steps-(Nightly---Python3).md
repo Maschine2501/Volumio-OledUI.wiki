@@ -1,5 +1,9 @@
+## 1st step:
+---
 sudo apt-get update
 
+## 2nd step:
+---
 sudo apt-get install -y build-essential tk-dev libncurses5-dev libncursesw5-dev libreadline6-dev libdb5.3-dev libgdbm-dev libsqlite3-dev libssl-dev libbz2-dev libexpat1-dev liblzma-dev zlib1g-dev libffi-dev tar wget vim
 
 wget https://www.python.org/ftp/python/3.8.2/Python-3.8.2.tgz
@@ -14,15 +18,16 @@ sudo make -j4
 
 sudo make install
 
-#### alias python3=python3.8
+alias python3=python3.8
 
-### Check Python Version
----
+#### Check Python Version
+
 python3 -V
----
 
 sudo rm -f Python-3.8.2.tgz
 
+## 3rd step:
+---
 sudo dpkg-reconfigure tzdata
 
 sudo apt-get install -y python3-dev python3-pip libfreetype6-dev libjpeg-dev build-essential python3-rpi.gpio
@@ -33,6 +38,8 @@ sudo pip3.8 install --upgrade socketIO-client luma.oled
 
 sudo apt-get install python3-pycurl
 
+## 4th step:
+---
 git clone https://github.com/Maschine2501/Volumio-OledUI.git
  
 chmod +x ~/Volumio-OledUI/oledui-nightly.py
