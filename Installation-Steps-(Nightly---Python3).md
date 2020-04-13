@@ -20,10 +20,12 @@ sudo make install
 
 alias python3=python3.8
 
-#### Check Python Version
-
+## Check Python Version:
+---
 python3 -V
 
+#### remove package:
+---
 sudo rm -f Python-3.8.2.tgz
 
 ## 3rd step:
