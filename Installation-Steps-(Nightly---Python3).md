@@ -55,7 +55,10 @@ sudo pip3 install socketIO-client
 
 sudo pip3 install --upgrade luma.oled
 
-sudo apt-get install python-pycurl
+sudo apt install libcurl4-openssl-dev libssl-dev
+
+sudo pip3 install pycurl
+
 
 ## 4th step:
 ---
