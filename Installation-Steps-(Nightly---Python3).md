@@ -51,7 +51,7 @@ sudo apt-get install -y python3-dev python3-setuptools python3-pip libfreetype6-
 
 sudo pip3 install --upgrade setuptools pip wheel
 
-sudo pip3 install "python-socketio[client]"
+sudo pip3 install socketIO-client
 
 sudo pip3 install --upgrade luma.oled
 
