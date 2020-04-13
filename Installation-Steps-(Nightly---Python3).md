@@ -1,10 +1,8 @@
 sudo apt-get update
 
-sudo apt-get install build-essential checkinstall
+sudo apt-get install -y build-essential tk-dev libncurses5-dev libncursesw5-dev libreadline6-dev libdb5.3-dev libgdbm-dev libsqlite3-dev libssl-dev libbz2-dev libexpat1-dev liblzma-dev zlib1g-dev libffi-dev tar wget vim
 
-sudo apt-get install libreadline-gplv2-dev libncursesw5-dev libssl-dev libsqlite3-dev tk-dev libgdbm-dev libc6-dev libbz2-dev libffi-dev zlib1g-dev
-
-sudo wget https://www.python.org/ftp/python/3.8.2/Python-3.8.2.tgz
+wget https://www.python.org/ftp/python/3.8.2/Python-3.8.2.tgz
 
 sudo tar xzf Python-3.8.2.tgz
 
@@ -12,17 +10,20 @@ cd Python-3.8.2
 
 sudo ./configure --enable-optimizations
 
-sudo make altinstall
+sudo make -j4
 
-Step 4 – Check Python Version
+sudo make install
 
+#### alias python3=python3.8
+
+### Check Python Version
+---
 python3 -V
+---
 
 sudo rm -f Python-3.8.2.tgz
 
 sudo dpkg-reconfigure tzdata
-
-
 
 sudo apt-get install -y python3-dev python3-pip libfreetype6-dev libjpeg-dev build-essential python3-rpi.gpio
 
