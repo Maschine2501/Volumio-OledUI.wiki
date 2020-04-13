@@ -10,11 +10,17 @@ wget https://www.python.org/ftp/python/3.8.2/Python-3.8.2.tgz
 
 sudo tar xzf Python-3.8.2.tgz
 
+sudo -s
+
+apt install libssl-dev libncurses5-dev libsqlite3-dev libreadline-dev libtk8.5 libgdm-dev libdb4o-cil-dev libpcap-dev
+
+cd
+
 cd Python-3.8.2
 
-sudo ./configure --enable-optimizations
+sudo ./configure
 
-sudo make -j4
+sudo make
 
 sudo make install
 
