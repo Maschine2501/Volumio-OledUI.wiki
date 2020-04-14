@@ -33,9 +33,9 @@ sudo rm -fr ./Python-3.5.2*
 python3 --version
 
 pip3 -v
-## If python3 != 3.8.2, set symlink:
+## If python3 != 3.5.2, set symlink:
 ---
-alias python3=python3.8
+alias python3=python3.5
 
 ## Update your default pip installation with:
 ---
